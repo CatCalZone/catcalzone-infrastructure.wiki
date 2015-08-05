@@ -38,12 +38,17 @@ For cookbook testing:
  * Databags are global, use them if you want to share the same data across many nodes
  * Vagrant works well for static infrastructures and VMs only, but is not a good fit for elastic infrastructures (autoscaling) 
 
+Test
+: a definition list
+
+bla
+
 
 ## Common Pitfalls (also: Neat Tricks and Tips)
 
 ### Chef shared folders are lost after `vagrant reload`
 
-When developing / testing Chef recipes using Vagrant you might hit a point where Chef runs suddenly fail after a `vagrant reload` because the shared folder with the chef recipes which are usually mounted into the VM are suddenly lost. This is an [annoying known bug](https://github.com/mitchellh/vagrant/issues/5199) in Vagrant 1.7.2 (which should be fixed in 1.7.4 actually). You can make it work again [by deleting the `.vagrant/machines/<name>/virtualbox/synced_folder` cache file](https://github.com/mitchellh/vagrant/issues/5199#issuecomment-70603756).
+When developing / testing Chef recipes using Vagrant you might hit a point where Chef runs suddenly fail after a `vagrant reload` because the shared folder with the chef recipes which are usually mounted into the VM are suddenly lost. This is an [annoying known bug](https://github.com/mitchellh/vagrant/issues/5199) in Vagrant 1.7.2 (which should be fixed in 1.7.4 actually). You can make it work again by [deleting the `.vagrant/machines/<name>/virtualbox/synced_folder` cache file](https://github.com/mitchellh/vagrant/issues/5199#issuecomment-70603756).
 
 ### Computed attributes having stale values 
 
