@@ -65,8 +65,11 @@ end
 
 ## Glossary
 
- **"cookbook"**: the unit of reuse in Chef. It may contain attributes, recipes, files, templates, libraries, etc..
- **"library cookbook"**: a cookbook which contains libraries only that can be reused from within other cookbooks / recipes
+| Term | Definition |
+| --- | --- |
+| **cookbook** | the unit of reuse in Chef. It may contain attributes, recipes, files, templates, libraries, etc..
+| **library cookbook** | a cookbook which contains libraries only that can be reused from within other cookbooks / recipes
+
  **"wrapper cookbook"**: a cookbook with the purpose of wrapping another cookbook, e.g. setting attribute values of the wrapped cookbook or augmenting it with additional functionality
  **"basebox"**:  a basebox in Vagrant denotes the binary image to start from, usually this is a vanilla operating system plus the vagrant user with passwordless sudo permissions
  **"immutable infrastructure"+*: the idea of keeping your infrastructure immutable, e.g. swapping out complete servers instead of updating servers
