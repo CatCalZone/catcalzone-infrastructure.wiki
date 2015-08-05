@@ -55,10 +55,12 @@ Sometimes you want to reuse common parts in Chef environments, e.g. "prod and te
 
 ### Chef will only do what you say
 
-Chef will only do what you say, e.g. removing `package "foo"` from your recipe will not remove the package from the system. If you want that you have to say it:```
+Chef will only do what you say, e.g. removing `package "foo"` from your recipe will not remove the package from the system. If you want that you have to say it:
+```ruby
 package "foo" do
   action :remove
-end```
+end
+```
 
 
 ## Glossary
